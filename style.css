@@ -39,6 +39,7 @@
 .navbar a:focus {
   color: rgb(250, 191, 230);
   text-decoration: underline;
+  font-weight: bold;
 } 
 
 a:focus{
