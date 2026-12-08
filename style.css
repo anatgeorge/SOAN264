@@ -1,0 +1,95 @@
+.container {
+  display: grid;
+  grid-template-columns: 13em 1fr;
+  /* Sidebar width, then remaining space */
+  grid-template-areas: "navbar main";
+  /* This defines the visual positions */
+  background-color: rgb(250, 220, 240);
+  gap: 1em;
+}
+
+.navbar {
+  margin-top: 0;
+  height: 100%;
+  width: 8em;
+  position: fixed;
+  top: 0;
+  left: .5em;
+  z-index: 1;
+  grid-area: navbar;
+  background-color: rgb(38, 1, 113);
+}
+
+.navbar a {
+  font-family: monospace;
+  font-weight: bold;
+  color: rgb(255, 255, 255);
+  display: inline-block;
+  text-decoration: none;
+}
+
+.content {
+  margin-bottom: 0;
+  grid-area: main;
+  width: 100vh;
+  min-height: 100vh;
+
+}
+
+.navbar a:focus {
+  color: rgb(250, 191, 230);
+  text-decoration: underline;
+} 
+
+a:focus{
+  font-weight: bold;
+}
+
+.navbar a:hover {
+  color: rgb(250, 191, 230);
+  text-decoration: underline;
+}
+a:hover {
+  font-weight: bold;
+}
+
+ a:focus{
+  font-weight: normal;
+}
+
+
+.imageflex { display: flex; }
+.imageflexcontent { margin-left: 1em; margin-top: 0; }
+
+body {
+  font-size: 16px;
+  line-height: 1.5;
+  height: 100%;
+  margin-top: 0;
+  margin-bottom: 0;
+}
+
+h1 {
+  font-size: 2.5rem;
+  font-family: monospace;
+}
+
+h2 {
+  font-size: 1.875rem;
+  font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+
+h3 {
+  font-weight: normal;
+  font-size: 1.2rem;
+  font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+.def{
+  background-color: gold;
+  font-weight: bold;
+  display: inline;
+}
+p {
+  font-size: 1rem;
+  font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
