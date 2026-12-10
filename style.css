@@ -88,7 +88,7 @@ a:focus {
   flex: 1;
 }
 
-@figures (max-width: 600px) {
+@media (max-width: 600px) {
   .figure-item {
     flex-direction: column;
   }
