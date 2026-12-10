@@ -129,7 +129,7 @@ h3 {
   scroll-margin-top: 3rem;
 }
 
-.def:target{
+h3[id]:target{
   background-color:gold;
   display: inline;
 }
