@@ -124,17 +124,14 @@ h3 {
   font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
 }
 
-h3[id]{
+.def {
+  font-weight: bold;
   scroll-margin-top: 3rem;
 }
 
-h3:target{
+.def:target{
   background-color:gold;
   display: inline;
-}
-
-.def {
-  font-weight: bold;
 }
 
 p {
