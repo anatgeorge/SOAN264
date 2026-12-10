@@ -86,7 +86,18 @@ a:focus {
 
 .imageflexcontent {
   flex: 1;
+}
 
+@figures (max-width: 600px) {
+  .figure-item {
+    flex-direction: column;
+  }
+
+  .imageflex {
+    flex: none;
+    width: 100%;
+    max-width: 100%;
+  }
 }
 
 body {
