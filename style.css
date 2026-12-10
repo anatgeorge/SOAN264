@@ -59,7 +59,11 @@ a:hover {
 }
 
 
-.imageflex { display: flex; }
+.imageflex { 
+  display: flex;
+  width: 100%;
+  height: auto;
+}
 .imageflexcontent { margin-left: 1em; margin-top: 0; }
 
 body {
