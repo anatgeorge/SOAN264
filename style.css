@@ -61,7 +61,7 @@ a:hover {
 
 .imageflex { 
   display: flex;
-  width: 100%;
+  width: 13em;
   height: auto;
 }
 .imageflexcontent { margin-left: 1em; margin-top: 0; }
