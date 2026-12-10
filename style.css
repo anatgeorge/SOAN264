@@ -40,9 +40,9 @@
   color: rgb(250, 191, 230);
   text-decoration: underline;
   font-weight: bold;
-} 
+}
 
-a:focus{
+a:focus {
   font-weight: bold;
 }
 
@@ -50,21 +50,44 @@ a:focus{
   color: rgb(250, 191, 230);
   text-decoration: underline;
 }
+
 a:hover {
   font-weight: bold;
 }
 
- a:focus{
+a:focus {
   font-weight: normal;
 }
 
-
-.imageflex { 
+.figure-list{
   display: flex;
-  width: 13em;
-  height: auto;
+  flex-direction: column;
+  gap: 2rem;
+  max-width: 900px;
+  margin: 0 auto;
 }
-.imageflexcontent { margin-left: 1em; margin-top: 0; }
+
+.figure-item{
+  display: flex;
+  align-items: flex-start;
+  gap: 1.5rem; 
+}
+.figure-item img {
+  width: 100%;       /* Fills the wrapper width completely */
+  height: auto;      /* Scales height proportionally without stretching or cropping */
+  display: block;    /* Removes small bottom gap under inline images */
+}
+
+.imageflex {
+  height: auto;
+  flex: 0 0 35%; 
+  max-width: 300px;
+}
+
+.imageflexcontent {
+  flex: 1;
+
+}
 
 body {
   font-size: 16px;
@@ -89,11 +112,13 @@ h3 {
   font-size: 1.2rem;
   font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
 }
-.def{
+
+.def {
   background-color: gold;
   font-weight: bold;
   display: inline;
 }
+
 p {
   font-size: 1rem;
   font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
